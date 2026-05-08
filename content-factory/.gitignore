@@ -1,0 +1,36 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+assets/
+output/
+frames/
+
+*.mp4
+*.mp3
+*.wav
+*.png
+*.jpg
+*.vtt
+*.tsv
+
+content-factory/voice.txt
+allfiles.txt
+
+content-factory/voice.txt
+
+content-factory/input/story.txt
+content-factory/input/raw_reddit.txt
+
+# Environment variables
+.env
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Windows
+Thumbs.db
